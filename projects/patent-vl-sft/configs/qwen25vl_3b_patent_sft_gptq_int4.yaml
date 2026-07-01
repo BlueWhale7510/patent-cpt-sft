@@ -1,0 +1,16 @@
+### Run this after merge. Requires optimum>=1.24.0 and gptqmodel>=2.0.0.
+
+### model
+model_name_or_path: /root/AI/projects/patent-vl-sft/outputs/qwen25vl-3b/patent-sft-from-cpt-merged
+template: qwen2_vl
+trust_remote_code: true
+
+### export
+export_dir: /root/AI/projects/patent-vl-sft/outputs/qwen25vl-3b/patent-sft-from-cpt-gptq-int4
+export_quantization_bit: 4
+export_quantization_dataset: /root/AI/projects/patent-vl-sft/datasets/quant_calib.jsonl
+export_quantization_nsamples: 64
+export_quantization_maxlen: 128
+export_size: 5
+export_device: auto
+export_legacy_format: false

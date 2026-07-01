@@ -1,0 +1,77 @@
+# Large local assets
+models/
+datasets/parsed/
+datasets/raw/
+datasets/cache/
+
+# Third-party source checkout. Clone it separately when reproducing.
+projects/patent-vl-cpt/LlamaFactory/
+
+# Training outputs and checkpoints
+**/outputs/
+**/logs/
+**/checkpoint-*/
+**/runs/
+**/wandb/
+**/tensorboard/
+**/swanlog/
+**/mlruns/
+
+# Model weights and optimizer states
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.gguf
+*.onnx
+*.tflite
+optimizer.pt
+scheduler.pt
+training_args.bin
+rng_state*.pth
+
+# Python and notebook caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+.cache/
+
+# Environments
+.env
+.env.*
+env/
+venv/
+.venv/
+conda/
+miniconda*/
+anaconda*/
+
+# Secrets and credentials
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+*secret*
+*credential*
+*credentials*
+*token*
+*.kubeconfig
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.log

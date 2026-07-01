@@ -1,0 +1,20 @@
+{
+  "patent_cpt_train": {
+    "file_name": "train/train.jsonl",
+    "columns": {
+      "prompt": "text"
+    }
+  },
+  "patent_cpt_eval": {
+    "file_name": "eval/eval.jsonl",
+    "columns": {
+      "prompt": "text"
+    }
+  },
+  "patent_cpt_test": {
+    "file_name": "test/test.jsonl",
+    "columns": {
+      "prompt": "text"
+    }
+  }
+}

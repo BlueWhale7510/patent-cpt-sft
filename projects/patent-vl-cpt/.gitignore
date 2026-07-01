@@ -1,0 +1,39 @@
+# CPT datasets may contain real patent text; keep them out of public git by default.
+datasets/**/*.jsonl
+datasets/**/*report*.json
+reports/
+
+# Third-party source checkout. Clone it separately when reproducing.
+LlamaFactory/
+
+# Training outputs/checkpoints
+outputs/
+logs/
+checkpoint-*/
+
+# Model weights and optimizer states
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+optimizer.pt
+scheduler.pt
+training_args.bin
+rng_state*.pth
+
+# Caches
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.cache/
+.pytest_cache/
+
+# Local env/secrets
+.env
+.env.*
+*.pem
+*.key
+*secret*
+*credential*
+*token*

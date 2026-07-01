@@ -1,0 +1,13 @@
+### Note: Do not use quantization_bit when merging LoRA adapters.
+
+### model
+model_name_or_path: /root/AI/models/Qwen2.5-VL-3B-Instruct
+adapter_name_or_path: /root/AI/projects/patent-vl-sft/outputs/qwen25vl-3b/patent-sft-from-cpt-qlora-demo
+template: qwen2_vl
+trust_remote_code: true
+
+### export
+export_dir: /root/AI/projects/patent-vl-sft/outputs/qwen25vl-3b/patent-sft-from-cpt-merged
+export_size: 5
+export_device: cpu
+export_legacy_format: false
